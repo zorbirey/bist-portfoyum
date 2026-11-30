@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T23:19:30.655903+00:00",
+  "updatedAt": "2026-11-30T16:43:27.335218+00:00",
   "year": 2026,
   "source": "Geçmiş + gelecek + KAP doğrulanmış temettü takvimi",
   "count": 34,
@@ -235,22 +235,22 @@
       "source": "Doviz.com temettü takvimi"
     },
     {
+      "code": "BVSAN",
+      "name": "BULBULOGLU VINC",
+      "date": "15.12.2026",
+      "grossPerShare": 1.45,
+      "netPerShare": 1.2325,
+      "sourceNetPerShare": 1.23,
+      "withholdingRate": 15,
+      "source": "Doviz.com temettü takvimi"
+    },
+    {
       "code": "EBEBK",
       "name": "EBEBEK MAGAZACILIK",
       "date": "15.12.2026",
       "grossPerShare": 0.63,
       "netPerShare": 0.5355,
       "sourceNetPerShare": 0.53,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "BVSAN",
-      "name": "BULBULOGLU VINC",
-      "date": "15.12.2026",
-      "grossPerShare": 0.73,
-      "netPerShare": 0.6205,
-      "sourceNetPerShare": 0.62,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
