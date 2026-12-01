@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-30T16:43:27.335218+00:00",
+  "updatedAt": "2026-12-01T07:19:52.655484+00:00",
   "year": 2026,
   "source": "Geçmiş + gelecek + KAP doğrulanmış temettü takvimi",
-  "count": 34,
+  "count": 33,
   "dividends": [
     {
       "code": "FROTO",
@@ -195,12 +195,12 @@
       "source": "KAP doğrulanmış 2026 temettü kaydı"
     },
     {
-      "code": "DESA",
-      "name": "DESA DERI",
-      "date": "30.11.2026",
-      "grossPerShare": 0.1,
-      "netPerShare": 0.085,
-      "sourceNetPerShare": 0.08,
+      "code": "SUMAS",
+      "name": "SUMAS SUNI TAHTA",
+      "date": "07.12.2026",
+      "grossPerShare": 2.17,
+      "netPerShare": 1.8445,
+      "sourceNetPerShare": 1.84,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
@@ -211,16 +211,6 @@
       "grossPerShare": 0.5,
       "netPerShare": 0.425,
       "sourceNetPerShare": 0.43,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "SUMAS",
-      "name": "SUMAS SUNI TAHTA",
-      "date": "07.12.2026",
-      "grossPerShare": 2.17,
-      "netPerShare": 1.8445,
-      "sourceNetPerShare": 1.84,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
@@ -295,22 +285,22 @@
       "source": "Doviz.com temettü takvimi"
     },
     {
-      "code": "SDTTR",
-      "name": "SDT UZAY VE SAVUNMA",
-      "date": "23.12.2026",
-      "grossPerShare": 0.01,
-      "netPerShare": 0.0085,
-      "sourceNetPerShare": 0.01,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
       "code": "AYGAZ",
       "name": "AYGAZ",
       "date": "23.12.2026",
       "grossPerShare": 4.65,
       "netPerShare": 3.9525,
       "sourceNetPerShare": 3.95,
+      "withholdingRate": 15,
+      "source": "Doviz.com temettü takvimi"
+    },
+    {
+      "code": "SDTTR",
+      "name": "SDT UZAY VE SAVUNMA",
+      "date": "23.12.2026",
+      "grossPerShare": 0.01,
+      "netPerShare": 0.0085,
+      "sourceNetPerShare": 0.01,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
