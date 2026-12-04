@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T05:49:22.082314+00:00",
+  "updatedAt": "2026-12-04T14:36:52.483578+00:00",
   "year": 2026,
   "source": "Geçmiş + gelecek + KAP doğrulanmış temettü takvimi",
-  "count": 33,
+  "count": 34,
   "dividends": [
     {
       "code": "FROTO",
@@ -195,22 +195,22 @@
       "source": "KAP doğrulanmış 2026 temettü kaydı"
     },
     {
-      "code": "SUMAS",
-      "name": "SUMAS SUNI TAHTA",
-      "date": "07.12.2026",
-      "grossPerShare": 2.17,
-      "netPerShare": 1.8445,
-      "sourceNetPerShare": 1.84,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
       "code": "OYAKC",
       "name": "OYAK CIMENTO",
       "date": "07.12.2026",
       "grossPerShare": 0.5,
       "netPerShare": 0.425,
       "sourceNetPerShare": 0.43,
+      "withholdingRate": 15,
+      "source": "Doviz.com temettü takvimi"
+    },
+    {
+      "code": "SUMAS",
+      "name": "SUMAS SUNI TAHTA",
+      "date": "07.12.2026",
+      "grossPerShare": 2.17,
+      "netPerShare": 1.8445,
+      "sourceNetPerShare": 1.84,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
@@ -285,22 +285,22 @@
       "source": "Doviz.com temettü takvimi"
     },
     {
-      "code": "AYGAZ",
-      "name": "AYGAZ",
-      "date": "23.12.2026",
-      "grossPerShare": 4.65,
-      "netPerShare": 3.9525,
-      "sourceNetPerShare": 3.95,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
       "code": "SDTTR",
       "name": "SDT UZAY VE SAVUNMA",
       "date": "23.12.2026",
       "grossPerShare": 0.01,
       "netPerShare": 0.0085,
       "sourceNetPerShare": 0.01,
+      "withholdingRate": 15,
+      "source": "Doviz.com temettü takvimi"
+    },
+    {
+      "code": "AYGAZ",
+      "name": "AYGAZ",
+      "date": "23.12.2026",
+      "grossPerShare": 4.65,
+      "netPerShare": 3.9525,
+      "sourceNetPerShare": 3.95,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
@@ -321,6 +321,16 @@
       "grossPerShare": 0.11,
       "netPerShare": 0.0935,
       "sourceNetPerShare": 0.1,
+      "withholdingRate": 15,
+      "source": "Doviz.com temettü takvimi"
+    },
+    {
+      "code": "ARDYZ",
+      "name": "ARD BILISIM TEKNOLOJILERI",
+      "date": "28.12.2026",
+      "grossPerShare": 0.02,
+      "netPerShare": 0.017,
+      "sourceNetPerShare": 0.02,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
