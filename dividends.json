@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T16:47:47.911709+00:00",
+  "updatedAt": "2026-12-08T16:28:01.595280+00:00",
   "year": 2026,
   "source": "Geçmiş + gelecek + KAP doğrulanmış temettü takvimi",
-  "count": 34,
+  "count": 32,
   "dividends": [
     {
       "code": "FROTO",
@@ -193,26 +193,6 @@
       "sourceNetPerShare": 12.75,
       "withholdingRate": 15,
       "source": "KAP doğrulanmış 2026 temettü kaydı"
-    },
-    {
-      "code": "OYAKC",
-      "name": "OYAK CIMENTO",
-      "date": "07.12.2026",
-      "grossPerShare": 0.5,
-      "netPerShare": 0.425,
-      "sourceNetPerShare": 0.43,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "SUMAS",
-      "name": "SUMAS SUNI TAHTA",
-      "date": "07.12.2026",
-      "grossPerShare": 2.17,
-      "netPerShare": 1.8445,
-      "sourceNetPerShare": 1.84,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
     },
     {
       "code": "TCELL",
