@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T18:45:37.434293+00:00",
+  "updatedAt": "2026-12-10T20:42:58.718868+00:00",
   "year": 2026,
   "source": "Geçmiş + gelecek + KAP doğrulanmış temettü takvimi",
-  "count": 32,
+  "count": 31,
   "dividends": [
     {
       "code": "FROTO",
@@ -195,16 +195,6 @@
       "source": "KAP doğrulanmış 2026 temettü kaydı"
     },
     {
-      "code": "TCELL",
-      "name": "TURKCELL",
-      "date": "09.12.2026",
-      "grossPerShare": 4.0,
-      "netPerShare": 3.4,
-      "sourceNetPerShare": 3.4,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
       "code": "BVSAN",
       "name": "BULBULOGLU VINC",
       "date": "15.12.2026",
@@ -235,22 +225,22 @@
       "source": "Doviz.com temettü takvimi"
     },
     {
-      "code": "NTHOL",
-      "name": "NET HOLDING",
-      "date": "16.12.2026",
-      "grossPerShare": 1.0,
-      "netPerShare": 0.85,
-      "sourceNetPerShare": 0.85,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
       "code": "BIMAS",
       "name": "BIM MAGAZALAR",
       "date": "16.12.2026",
       "grossPerShare": 2.5,
       "netPerShare": 2.125,
       "sourceNetPerShare": 2.13,
+      "withholdingRate": 15,
+      "source": "Doviz.com temettü takvimi"
+    },
+    {
+      "code": "NTHOL",
+      "name": "NET HOLDING",
+      "date": "16.12.2026",
+      "grossPerShare": 1.0,
+      "netPerShare": 0.85,
+      "sourceNetPerShare": 0.85,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
@@ -295,22 +285,22 @@
       "source": "Doviz.com temettü takvimi"
     },
     {
-      "code": "MEDTR",
-      "name": "MEDITERA TIBBI MALZEME",
-      "date": "28.12.2026",
-      "grossPerShare": 0.11,
-      "netPerShare": 0.0935,
-      "sourceNetPerShare": 0.1,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
       "code": "ARDYZ",
       "name": "ARD BILISIM TEKNOLOJILERI",
       "date": "28.12.2026",
       "grossPerShare": 0.02,
       "netPerShare": 0.017,
       "sourceNetPerShare": 0.02,
+      "withholdingRate": 15,
+      "source": "Doviz.com temettü takvimi"
+    },
+    {
+      "code": "MEDTR",
+      "name": "MEDITERA TIBBI MALZEME",
+      "date": "28.12.2026",
+      "grossPerShare": 0.11,
+      "netPerShare": 0.0935,
+      "sourceNetPerShare": 0.1,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
