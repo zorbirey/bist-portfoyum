@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T00:59:00.558813+00:00",
+  "updatedAt": "2026-12-16T15:53:03.775837+00:00",
   "year": 2026,
   "source": "Geçmiş + gelecek + KAP doğrulanmış temettü takvimi",
-  "count": 31,
+  "count": 29,
   "dividends": [
     {
       "code": "FROTO",
@@ -195,32 +195,12 @@
       "source": "KAP doğrulanmış 2026 temettü kaydı"
     },
     {
-      "code": "EBEBK",
-      "name": "EBEBEK MAGAZACILIK",
-      "date": "15.12.2026",
-      "grossPerShare": 0.63,
-      "netPerShare": 0.5355,
-      "sourceNetPerShare": 0.53,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "YIGIT",
-      "name": "YIGIT AKU",
-      "date": "15.12.2026",
-      "grossPerShare": 0.19,
-      "netPerShare": 0.1615,
-      "sourceNetPerShare": 0.19,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "BVSAN",
-      "name": "BULBULOGLU VINC",
-      "date": "15.12.2026",
-      "grossPerShare": 1.45,
-      "netPerShare": 1.2325,
-      "sourceNetPerShare": 1.23,
+      "code": "NTHOL",
+      "name": "NET HOLDING",
+      "date": "16.12.2026",
+      "grossPerShare": 1.0,
+      "netPerShare": 0.85,
+      "sourceNetPerShare": 0.85,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
@@ -231,16 +211,6 @@
       "grossPerShare": 2.5,
       "netPerShare": 2.125,
       "sourceNetPerShare": 2.13,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "NTHOL",
-      "name": "NET HOLDING",
-      "date": "16.12.2026",
-      "grossPerShare": 1.0,
-      "netPerShare": 0.85,
-      "sourceNetPerShare": 0.85,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
@@ -271,6 +241,16 @@
       "grossPerShare": 4.65,
       "netPerShare": 3.9525,
       "sourceNetPerShare": 3.95,
+      "withholdingRate": 15,
+      "source": "Doviz.com temettü takvimi"
+    },
+    {
+      "code": "FORTE",
+      "name": "FORTE BILGI ILETISIM",
+      "date": "23.12.2026",
+      "grossPerShare": 0.52,
+      "netPerShare": 0.442,
+      "sourceNetPerShare": 0.44,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
