@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T22:58:26.303444+00:00",
+  "updatedAt": "2026-12-17T11:31:50.761580+00:00",
   "year": 2026,
   "source": "Geçmiş + gelecek + KAP doğrulanmış temettü takvimi",
-  "count": 29,
+  "count": 27,
   "dividends": [
     {
       "code": "FROTO",
@@ -195,42 +195,12 @@
       "source": "KAP doğrulanmış 2026 temettü kaydı"
     },
     {
-      "code": "NTHOL",
-      "name": "NET HOLDING",
-      "date": "16.12.2026",
-      "grossPerShare": 1.0,
-      "netPerShare": 0.85,
-      "sourceNetPerShare": 0.85,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "BIMAS",
-      "name": "BIM MAGAZALAR",
-      "date": "16.12.2026",
-      "grossPerShare": 2.5,
-      "netPerShare": 2.125,
-      "sourceNetPerShare": 2.13,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
       "code": "BEGYO",
       "name": "BATI EGE GMYO",
       "date": "21.12.2026",
       "grossPerShare": 0.02,
       "netPerShare": 0.017,
       "sourceNetPerShare": 0.02,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "SDTTR",
-      "name": "SDT UZAY VE SAVUNMA",
-      "date": "23.12.2026",
-      "grossPerShare": 0.01,
-      "netPerShare": 0.0085,
-      "sourceNetPerShare": 0.01,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
@@ -255,6 +225,16 @@
       "source": "Doviz.com temettü takvimi"
     },
     {
+      "code": "SDTTR",
+      "name": "SDT UZAY VE SAVUNMA",
+      "date": "23.12.2026",
+      "grossPerShare": 0.01,
+      "netPerShare": 0.0085,
+      "sourceNetPerShare": 0.01,
+      "withholdingRate": 15,
+      "source": "Doviz.com temettü takvimi"
+    },
+    {
       "code": "SRVGY",
       "name": "SERVET GMYO",
       "date": "25.12.2026",
@@ -265,22 +245,22 @@
       "source": "Doviz.com temettü takvimi"
     },
     {
-      "code": "MEDTR",
-      "name": "MEDITERA TIBBI MALZEME",
-      "date": "28.12.2026",
-      "grossPerShare": 0.11,
-      "netPerShare": 0.0935,
-      "sourceNetPerShare": 0.1,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
       "code": "ARDYZ",
       "name": "ARD BILISIM TEKNOLOJILERI",
       "date": "28.12.2026",
       "grossPerShare": 0.02,
       "netPerShare": 0.017,
       "sourceNetPerShare": 0.02,
+      "withholdingRate": 15,
+      "source": "Doviz.com temettü takvimi"
+    },
+    {
+      "code": "MEDTR",
+      "name": "MEDITERA TIBBI MALZEME",
+      "date": "28.12.2026",
+      "grossPerShare": 0.11,
+      "netPerShare": 0.0935,
+      "sourceNetPerShare": 0.1,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
