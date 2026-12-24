@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T19:02:28.997480+00:00",
+  "updatedAt": "2026-12-24T12:15:03.198318+00:00",
   "year": 2026,
   "source": "Geçmiş + gelecek + KAP doğrulanmış temettü takvimi",
-  "count": 26,
+  "count": 23,
   "dividends": [
     {
       "code": "FROTO",
@@ -193,36 +193,6 @@
       "sourceNetPerShare": 12.75,
       "withholdingRate": 15,
       "source": "KAP doğrulanmış 2026 temettü kaydı"
-    },
-    {
-      "code": "FORTE",
-      "name": "FORTE BILGI ILETISIM",
-      "date": "23.12.2026",
-      "grossPerShare": 0.52,
-      "netPerShare": 0.442,
-      "sourceNetPerShare": 0.44,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "SDTTR",
-      "name": "SDT UZAY VE SAVUNMA",
-      "date": "23.12.2026",
-      "grossPerShare": 0.01,
-      "netPerShare": 0.0085,
-      "sourceNetPerShare": 0.01,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "AYGAZ",
-      "name": "AYGAZ",
-      "date": "23.12.2026",
-      "grossPerShare": 4.65,
-      "netPerShare": 3.9525,
-      "sourceNetPerShare": 3.95,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
     },
     {
       "code": "GWIND",
