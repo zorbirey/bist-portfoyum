@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T18:57:26.835742+00:00",
+  "updatedAt": "2026-12-25T12:00:06.922967+00:00",
   "year": 2026,
   "source": "Geçmiş + gelecek + KAP doğrulanmış temettü takvimi",
-  "count": 23,
+  "count": 24,
   "dividends": [
     {
       "code": "FROTO",
@@ -211,6 +211,16 @@
       "grossPerShare": 0.08,
       "netPerShare": 0.068,
       "sourceNetPerShare": 0.08,
+      "withholdingRate": 15,
+      "source": "Doviz.com temettü takvimi"
+    },
+    {
+      "code": "BORSK",
+      "name": "BOR SEKER",
+      "date": "25.12.2026",
+      "grossPerShare": 0.26,
+      "netPerShare": 0.221,
+      "sourceNetPerShare": 0.22,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
