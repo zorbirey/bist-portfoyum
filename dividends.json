@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T18:39:27.595962+00:00",
+  "updatedAt": "2026-12-28T14:00:20.698811+00:00",
   "year": 2026,
   "source": "Geçmiş + gelecek + KAP doğrulanmış temettü takvimi",
-  "count": 24,
+  "count": 21,
   "dividends": [
     {
       "code": "FROTO",
@@ -195,32 +195,12 @@
       "source": "KAP doğrulanmış 2026 temettü kaydı"
     },
     {
-      "code": "GWIND",
-      "name": "Galata Wind Enerji",
-      "date": "25.12.2026",
-      "grossPerShare": 0.74,
-      "netPerShare": 0.629,
-      "sourceNetPerShare": 0.63,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "SRVGY",
-      "name": "Servet GMYO",
-      "date": "25.12.2026",
-      "grossPerShare": 0.08,
-      "netPerShare": 0.068,
-      "sourceNetPerShare": 0.08,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "BORSK",
-      "name": "Bor Şeker",
-      "date": "25.12.2026",
-      "grossPerShare": 0.26,
-      "netPerShare": 0.221,
-      "sourceNetPerShare": 0.22,
+      "code": "ARDYZ",
+      "name": "ARD Bilişim Teknolojileri",
+      "date": "28.12.2026",
+      "grossPerShare": 0.02,
+      "netPerShare": 0.017,
+      "sourceNetPerShare": 0.02,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     },
@@ -231,16 +211,6 @@
       "grossPerShare": 0.11,
       "netPerShare": 0.0935,
       "sourceNetPerShare": 0.1,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "ARDYZ",
-      "name": "ARD Bilişim Teknolojileri",
-      "date": "28.12.2026",
-      "grossPerShare": 0.02,
-      "netPerShare": 0.017,
-      "sourceNetPerShare": 0.02,
       "withholdingRate": 15,
       "source": "Doviz.com temettü takvimi"
     }
