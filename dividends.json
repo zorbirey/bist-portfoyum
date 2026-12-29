@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T23:50:50.989260+00:00",
+  "updatedAt": "2026-12-29T13:24:40.220199+00:00",
   "year": 2026,
   "source": "Geçmiş + gelecek + KAP doğrulanmış temettü takvimi",
-  "count": 21,
+  "count": 19,
   "dividends": [
     {
       "code": "FROTO",
@@ -193,26 +193,6 @@
       "sourceNetPerShare": 12.75,
       "withholdingRate": 15,
       "source": "KAP doğrulanmış 2026 temettü kaydı"
-    },
-    {
-      "code": "ARDYZ",
-      "name": "ARD Bilişim Teknolojileri",
-      "date": "28.12.2026",
-      "grossPerShare": 0.02,
-      "netPerShare": 0.017,
-      "sourceNetPerShare": 0.02,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
-    },
-    {
-      "code": "MEDTR",
-      "name": "Meditera Tıbbi Malzeme",
-      "date": "28.12.2026",
-      "grossPerShare": 0.11,
-      "netPerShare": 0.0935,
-      "sourceNetPerShare": 0.1,
-      "withholdingRate": 15,
-      "source": "Doviz.com temettü takvimi"
     }
   ]
 }
